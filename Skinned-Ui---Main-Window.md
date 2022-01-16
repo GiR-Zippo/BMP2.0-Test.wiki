@@ -19,6 +19,10 @@ To set the octave shit, you can use this slider: ![](https://user-images.githubu
 
 ## Open settings and window context menu
 To open the settings just left klick on this ![](https://user-images.githubusercontent.com/324273/149644627-d765216c-18c1-411b-850e-7fd4e6963e41.png) button, if you want to see extra windows or windows you closed just do a rigt click on it.
+* Show Bards Window = will show you the bards window
+* Show Playlist Window = shows the playlist window
+* ExtendedView = show the former EQ window attached on the bottom of the main window
+* Reset window positions = resets the player windows to the default location
 
 ## Playlist functions
 With this buttons ![](https://user-images.githubusercontent.com/324273/149644710-f9f4d376-4bfb-432d-8a47-1a02f6033871.png) you are able to load the the previous or next song in your playlist.
