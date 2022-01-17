@@ -13,7 +13,7 @@ To remove a song, select it and press ![](https://user-images.githubusercontent.
 * clear playlist = clears the playlist
 
 ## Reorganize the songs
-To rearrange the songs in the playlist, simply drag and drop the song.
+To rearrange the songs in the playlist, simply drag and drop the song to the desired position in the playlist.
 
 ## Prelisten songs
 Song in the playlist can be listened without a bard by selecting a song and clicking on ![](https://user-images.githubusercontent.com/324273/149684875-bcaf42f2-9fae-43a0-b288-11c4c7eced72.png).
